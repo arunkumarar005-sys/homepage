@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABC Public School</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .navUpper {
+        width: 100%;
+        height: 25px;
+        background-color: #132f50;
+      }
+      .upperLink {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        width: 100%;
+        height: 55px;
+        font-weight: bold;
+        box-shadow:
+          rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+          rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+      }
+      .upperLink a {
+        text-decoration: none;
+      }
+      .upperLink .menu:hover {
+        color: #5c5cff;
+      }
+
+      .schoolname {
+        font-size: 25px;
+        margin-right: 600px;
+        cursor: default;
+        pointer-events: none;
+      }
+
+      .hero {
+        position: relative;
+        width: 100%;
+        height: 89vh;
+        background-image: url("student.png");
+        background-repeat: no-repeat;
+        background-position: top center;
+        background-size: cover;
+      }
+
+      .main-content h1 {
+        color: white;
+        font-size: 39px;
+      }
+
+      .line {
+        border: 1px solid #e7e7e7;
+        width: 420px;
+        margin: 5px 0px 10px 0px;
+      }
+      .main-content p {
+        color: white;
+        font-family: "Lucida Console", "Courier New", monospace;
+        font-size: 13px;
+        margin-bottom: 20px;
+      }
+
+      .main-content {
+        position: absolute;
+        left: 80px;
+        top: 230px;
+      }
+      .btn button {
+        color: white;
+      }
+      .btn-1 {
+        background-color: #f6bb51;
+        border: none;
+        font-size: 16px;
+        border-radius: 4px;
+        padding: 8px;
+        margin-right: 10px;
+      }
+      .btn-2 {
+        background-color: #132f50;
+        border: 1px solid white;
+        border-radius: 4px;
+        font-size: 16px;
+        padding: 8px;
+      }
+      .btn-2:hover {
+        background-color: #5c5cff;
+        cursor: pointer;
+      }
+      .btn-1:hover {
+        background-color: #757500;
+        cursor: pointer;
+      }
+
+      /* about */
+      .about {
+        margin-top: 25px;
+        display: flex;
+        justify-content: center;
+      }
+      .about fieldset {
+        width: 65%;
+        border-bottom: none;
+        border-left: none;
+        border-right: none;
+      }
+      .about fieldset legend {
+        text-align: center;
+        font-size: 23px;
+        font-weight: bold;
+        color: #132f50;
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+      .about fieldset p {
+        margin-top: 10px;
+        font-family: 14px;
+        line-height: 1.5;
+        margin-left: 8px;
+      }
+
+      /* forms */
+
+      .forms {
+        width: 100%;
+        height: 345px;
+        background-color: #f3f7f9;
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .forms fieldset {
+        margin-top: 30px;
+        width: 65%;
+        border-bottom: none;
+        border-left: none;
+        border-right: none;
+      }
+      .forms fieldset legend {
+        text-align: center;
+        font-size: 23px;
+        font-weight: bold;
+        color: #132f50;
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+      .admission form {
+        margin-top: 30px;
+        margin-left: 20px;
+      }
+      .admission form input {
+        margin-right: 10px;
+      }
+
+      .admission form button {
+        background-color: #132f50;
+        border: 1px solid white;
+        border-radius: 4px;
+        font-size: 16px;
+        padding: 8px;
+        color: white;
+      }
+
+      .admission form button :hover {
+        background-color: #5c5cff;
+        cursor: pointer;
+      }
+
+      /* toppers */
+
+      .toppers {
+        width: 100%;
+        height: 345px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .toppers fieldset {
+        width: 65%;
+        border-bottom: none;
+        border-left: none;
+        border-right: none;
+        margin-top: 25px;
+      }
+      .toppers fieldset legend {
+        text-align: center;
+        font-size: 23px;
+        font-weight: bold;
+        color: #132f50;
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+      .toppers table {
+        margin-top: 30px;
+        width: 800px;
+        height: 250px;
+        text-align: center;
+      }
+      .toppers table th {
+        color: white;
+        background-color: #132f50;
+      }
+
+      /* contact */
+
+      .contact {
+        width: 100%;
+        height: 345px;
+        background-color: #f3f7f9;
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .contact fieldset {
+        margin-top: 30px;
+        width: 65%;
+        border-bottom: none;
+        border-left: none;
+        border-right: none;
+      }
+      .contact fieldset legend {
+        text-align: center;
+        font-size: 23px;
+        font-weight: bold;
+        color: #132f50;
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+
+      .contact form {
+        margin-top: 30px;
+        margin-left: 20px;
+      }
+      .contact form input {
+        margin-right: 10px;
+      }
+
+      .contact form button {
+        background-color: #132f50;
+        border: 1px solid white;
+        border-radius: 4px;
+        font-size: 16px;
+        padding: 8px;
+        color: white;
+      }
+
+      .contact form button:hover {
+        background-color: #5c5cff;
+        cursor: pointer;
+      }
+
+      /* footer */
+      .fa {
+        padding: 15px;
+        font-size: 20px;
+        width: 50px;
+        text-align: center;
+        text-decoration: none;
+        margin: 5px 2px;
+        border-radius: 50%;
+      }
+
+      .fa:hover {
+        opacity: 0.7;
+      }
+
+      .fa-facebook {
+        background: #3b5998;
+        color: white;
+      }
+
+      .fa-twitter {
+        background: #55acee;
+        color: white;
+      }
+
+      .fa-google {
+        background: #dd4b39;
+        color: white;
+      }
+
+      .fa-linkedin {
+        background: #007bb5;
+        color: white;
+      }
+
+      .fa-youtube {
+        background: #bb0000;
+        color: white;
+      }
+
+      .fa-instagram {
+        background: #125688;
+        color: white;
+      }
+
+      .foot {
+        width: 100%;
+        height: 170px;
+        background-color: #132f50;
+        position: relative;
+        display: flex;
+        gap: 700px;
+      }
+      .quick-links {
+        color: white;
+        margin-top: 40px;
+        margin-left: 110px;
+      }
+      .quick-links h3 {
+        margin-bottom: 20px;
+      }
+      .footer-content {
+        color: white;
+        margin-top: 20px;
+        line-height: 2;
+        margin-left: 40px;
+      }
+
+      .copyright {
+        background-color: #0b1f37;
+        color: white;
+        font-size: 14px;
+        padding: 10px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="navUpper"></div>
+    <nav class="upperLink">
+      <a href="#" class="schoolname">ABC Public School</a>
+      <a href="#" class="menu">Home</a>
+      <a href="#" class="menu">About US</a>
+      <a href="#" class="menu">Admissions</a>
+      <a href="#" class="menu">Academics</a>
+      <a href="#" class="menu">Toppers</a>
+      <a href="#" class="menu">Contact Us</a>
+    </nav>
+    <main>
+      <section class="hero">
+        <div class="main-content">
+          <h1>
+            Welcome to <br />
+            ABC Public School
+          </h1>
+
+          <div class="line"></div>
+          <p>Building Knowledge, Character and Future Leaders</p>
+          <div class="btn">
+            <button class="btn-1">Apply for Admission</button>
+            <button class="btn-2">Explore More</button>
+          </div>
+        </div>
+      </section>
+      <section class="about">
+        <fieldset>
+          <legend>About Our School</legend>
+          <p>
+            ABC Public School was established in 2005 with the vision of
+            providing quality education and strong moral values. Our school
+            focuses on academic excellence, discipline, and the overall
+            development of students.
+          </p>
+          <p>
+            We provide modern classrooms, experienced teachers, and various
+            extracurricular activities for students.
+          </p>
+        </fieldset>
+      </section>
+      <section class="admission">
+        <div class="forms">
+          <fieldset>
+            <legend>Admission Form</legend>
+            <form action="#">
+              <input
+                style="width: 360px; height: 30px; padding-left: 10px"
+                type="text"
+                placeholder="First Name"
+              />
+              <input
+                type="text"
+                style="width: 360px; height: 30px; padding-left: 10px"
+                placeholder="Last Name"
+              />
+              <select
+                name="gender"
+                style="width: 205px; height: 30px; padding-left: 10px"
+              >
+                <option value="" disabled selected>Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option></select
+              ><br /><br />
+              <input
+                type="text"
+                style="
+                  width: 470px;
+                  height: 30px;
+                  padding-left: 10px;
+                  padding-left: 10px;
+                "
+                placeholder="Class Applying For"
+              />
+              <input
+                type="text"
+                style="width: 470px; height: 30px; padding-left: 10px"
+                placeholder="Parent Name"
+              /><br /><br />
+              <input
+                type="text"
+                style="width: 350px; height: 30px; padding-left: 10px"
+                placeholder="Mobile Number"
+              />
+              <input
+                type="email"
+                style="width: 590px; height: 30px; padding-left: 10px"
+                placeholder="Email Address"
+              /><br /><br />
+              <input
+                type="text"
+                style="width: 955px; height: 30px; padding-left: 10px"
+                placeholder="Address"
+              /><br /><br /><br />
+              <center><button type="submit">Submit Application</button></center>
+            </form>
+          </fieldset>
+        </div>
+      </section>
+      <section class="toppers">
+        <fieldset>
+          <legend>Our School Toppers</legend>
+          <center>
+            <table border="1" cellspacing="0" cellpadding="10">
+              <tbody>
+                <tr>
+                  <th>S.no</th>
+                  <th>Student Name</th>
+                  <th>Class</th>
+                  <th>Percentage</th>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>Arun</td>
+                  <td>10</td>
+                  <td>98%</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Azar</td>
+                  <td>10</td>
+                  <td>96%</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Bala</td>
+                  <td>10</td>
+                  <td>95%</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Nirmala</td>
+                  <td>10</td>
+                  <td>97%</td>
+                </tr>
+              </tbody>
+            </table>
+          </center>
+        </fieldset>
+      </section>
+      <section class="contact">
+        <fieldset>
+          <legend>Contact US</legend>
+          <form action="#">
+            <input
+              style="width: 469px; height: 30px; padding-left: 10px"
+              type="text"
+              placeholder="Name"
+            />
+            <input
+              type="text"
+              style="width: 470px; height: 30px; padding-left: 10px"
+              placeholder="Mobile Number"
+            /><br /><br />
+            <input
+              type="email"
+              style="width: 470px; height: 30px; padding-left: 10px"
+              placeholder="Email"
+            />
+
+            <input
+              type="text"
+              style="width: 470px; height: 30px; padding-left: 10px"
+              placeholder="Subject"
+            /><br /><br />
+            <input
+              type="text"
+              style="width: 955px; height: 55px; padding-left: 10px"
+              placeholder="Message"
+            /><br /><br /><br />
+            <center><button type="submit">Send Message</button></center>
+          </form>
+        </fieldset>
+      </section>
+    </main>
+    <footer>
+      <div class="foot">
+        <div class="footer-content">
+          <h3>ABC Public School</h3>
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            21 Anna Street, Chennai, Tamil Nadu
+          </p>
+
+          <p>
+            <i class="fa-solid fa-phone"></i>
+            +91 9876543210
+          </p>
+
+          <p>
+            <i class="fa-solid fa-envelope"></i>
+            abcschool@gmail.com
+          </p>
+        </div>
+        <div class="quick-links">
+          <h3>Quick Links</h3>
+
+          <a href="#" class="fa fa-facebook"></a>
+          <a href="#" class="fa fa-twitter"></a>
+          <a href="#" class="fa fa-google"></a>
+          <a href="#" class="fa fa-linkedin"></a>
+          <a href="#" class="fa fa-youtube"></a>
+          <a href="#" class="fa fa-instagram"></a>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026 ABC Public School. All Rights Reserved</p>
+      </div>
+    </footer>
+  </body>
+</html>
